@@ -1,0 +1,15 @@
+{
+  "short_name": "LowCreate",
+  "name": "LowCreate",
+  "icons": [
+    {
+      "src": "images/procreate.png",
+      "type": "image/png",
+      "sizes": "900x900"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1d1e22",
+  "background_color": "#ffffff"
+}

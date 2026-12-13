@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+a,
+input[type='range'],
+input[type='color'],
+input[type='radio'],
+label {
+  cursor: pointer;
+}
+
+button {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+label {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 6px;
+}
+
+@media (max-width: 760px) {
+  .origin-file-actions {
+    top: 8px !important;
+    right: 8px;
+    left: 8px !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .origin-tool-actions {
+    top: 58px !important;
+    right: 8px !important;
+    left: 8px;
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 4px;
+  }
+
+  .origin-history-actions {
+    bottom: 8px !important;
+    left: 8px !important;
+    flex-direction: row !important;
+    gap: 8px !important;
+  }
+}
+
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
